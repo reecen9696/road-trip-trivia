@@ -1,0 +1,10 @@
+{
+  "name": "General Trivia Show",
+  "short_name": "Trivia Show",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff0f5",
+  "theme_color": "#9d1b5b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
